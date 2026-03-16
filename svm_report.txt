@@ -1,0 +1,12 @@
+SVM Accuracy: 0.6566
+
+              precision    recall  f1-score   support
+
+   blackspot       0.67      0.09      0.16        22
+      canker       0.57      0.91      0.70        22
+       fresh       0.91      0.64      0.75        33
+    grenning       0.58      1.00      0.73        22
+
+    accuracy                           0.66        99
+   macro avg       0.68      0.66      0.59        99
+weighted avg       0.71      0.66      0.60        99

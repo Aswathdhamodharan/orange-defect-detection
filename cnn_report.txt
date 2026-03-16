@@ -1,0 +1,12 @@
+MobileNetV2 Accuracy: 0.9798
+
+              precision    recall  f1-score   support
+
+   blackspot       0.95      0.95      0.95        22
+      canker       0.95      0.95      0.95        22
+       fresh       1.00      1.00      1.00        33
+    grenning       1.00      1.00      1.00        22
+
+    accuracy                           0.98        99
+   macro avg       0.98      0.98      0.98        99
+weighted avg       0.98      0.98      0.98        99
